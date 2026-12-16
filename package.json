@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build": "node -e \"require('node:fs').cpSync('public', 'dist', {recursive:true})\" && esbuild src.tsx --minify --bundle --outfile=dist/app.js"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0",
+    "esbuild": "0.25.1"
+  }
+}
